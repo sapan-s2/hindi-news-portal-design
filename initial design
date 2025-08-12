@@ -1,0 +1,86 @@
+🇮🇳 Cost-Efficient Hosting Plan (India Perspective)
+🔹 1. Frontend (Angular PWA)
+Firebase Hosting – Spark Plan (Free Tier)
+
+✅ 10 GB storage/month
+
+✅ 10 GB bandwidth/month
+
+✅ Free SSL, custom domains
+
+Cost: ₹0/month (until you exceed limits)
+
+Beyond free tier: ~$0.026/GB stored, ~$0.15/GB transferred
+
+🔹 2. Backend (Express.js)
+Render – Free or Starter Plan
+
+Free tier:
+
+512 MB RAM, 0.1 CPU
+
+Suitable for low-traffic MVP
+
+Cost: ₹0/month
+
+Starter tier:
+
+512 MB RAM, 0.5 CPU
+
+Cost: ~$7/month (~₹585/month)
+
+🔹 3. Database (PostgreSQL)
+Neon – Free Plan
+
+✅ 0.5 GB storage
+
+✅ 190 compute hours/month
+
+✅ Autoscaling up to 2 vCPU
+
+Cost: ₹0/month
+
+Paid plans start at ~$19/month (~₹1,590/month) if you scale
+
+🔹 4. Object Storage (Images/Videos)
+Cloudflare R2 – Free Tier
+
+✅ 10 GB storage/month
+
+✅ 1M Class A ops, 10M Class B ops
+
+✅ Free egress (no data transfer fees!)
+
+Cost: ₹0/month
+
+Beyond free tier:
+
+₹1.25/GB stored
+
+₹0.36/1M read ops
+
+🔹 5. Authentication
+Firebase Auth – Free Tier
+
+✅ 10,000 authentications/month
+
+Beyond that: ₹0.83/authentication (~$0.01)
+
+🔹 6. Monitoring & Analytics
+Sentry (Free Tier): Error tracking for frontend/backend
+
+Google Analytics: Free for traffic analysis
+
+Cost: ₹0/month
+
+
+
+💰 Estimated Monthly Cost (MVP in India)
+Service	Provider	Cost (₹)
+Frontend Hosting	Firebase	₹0
+Backend Hosting	Render	₹0–₹585
+Database	Neon	₹0
+Object Storage	Cloudflare R2	₹0–₹125
+Auth	Firebase Auth	₹0
+Monitoring	Sentry/GA	₹0
+Total: ₹0–₹710/month for a fully functional MVP supporting ~1000 users/day.
